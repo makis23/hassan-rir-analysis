@@ -1,0 +1,699 @@
+testname: Plausibility test
+testId: Plausibility_Test
+bufferSize: 2048
+stopOnErrors: true
+showButtonPreviousPage: true
+remoteService: service/write.php
+
+
+pages:
+    - type: generic
+      id: first_page
+      name: Welcome
+      content: <p>In this experiment, you will judge how plausible different sound reproductions are at three listener positions. The test has three rounds, and each round includes five comparisons at each position.</p><ol><li><strong>Complete the comparisons:</strong> At each position, work through all five comparisons in each of the three rounds.</li><li><strong>Listen to the audio:</strong> Each comparison contains a reference and three test stimuli, SIM_LP, SIM_ORIG, and MEAS_LP. Play the reference and each test stimulus. You may replay any audio as needed.</li><li><strong>Rate plausibility:</strong> Use the rating scale to judge how plausible each test stimulus sounds compared with the reference. Rate each test stimulus separately.</li><li><strong>Finish the experiment:</strong> After completing all comparisons at all three positions, submit your results.</li></ol><p></p>
+    
+    - type: generic
+      id: plausibility_trial_1_position_1_instructions
+      name: Trial 1 - Position 1
+      content: 
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_1_position_1_random_1
+            name: MUSHRA - Trial 1, Position 1 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_1_position_1_random_2
+            name: MUSHRA - Trial 1, Position 1 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_1_position_1_random_3
+            name: MUSHRA - Trial 1, Position 1 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_1_position_1_random_4
+            name: MUSHRA - Trial 1, Position 1 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_1_position_1_random_5
+            name: MUSHRA - Trial 1, Position 1 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_1_position_2_instructions
+      name: Trial 1 - Position 2
+      content: 
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_1_position_2_random_1
+            name: MUSHRA - Trial 1, Position 2 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_1_position_2_random_2
+            name: MUSHRA - Trial 1, Position 2 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_1_position_2_random_3
+            name: MUSHRA - Trial 1, Position 2 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_1_position_2_random_4
+            name: MUSHRA - Trial 1, Position 2 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_1_position_2_random_5
+            name: MUSHRA - Trial 1, Position 2 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_1_position_3_instructions
+      name: Trial 1 - Position 3
+      content:
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_1_position_3_random_1
+            name: MUSHRA - Trial 1, Position 3 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_1_position_3_random_2
+            name: MUSHRA - Trial 1, Position 3 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_1_position_3_random_3
+            name: MUSHRA - Trial 1, Position 3 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS03_az0_el0_lp4000Hz.wav
+                       
+          - type: mushra
+            id: plausibility_trial_1_position_3_random_4
+            name: MUSHRA - Trial 1, Position 3 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_1_position_3_random_5
+            name: MUSHRA - Trial 1, Position 3 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_2_position_1_instructions
+      name: Trial 2 - Position 1
+      content: 
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_2_position_1_random_1
+            name: MUSHRA - Trial 2, Position 1 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_2_position_1_random_2
+            name: MUSHRA - Trial 2, Position 1 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_2_position_1_random_3
+            name: MUSHRA - Trial 2, Position 1 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS03_az0_el0_lp4000Hz.wav
+                
+          - type: mushra
+            id: plausibility_trial_2_position_1_random_4
+            name: MUSHRA - Trial 2, Position 1 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_2_position_1_random_5
+            name: MUSHRA - Trial 2, Position 1 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_2_position_2_instructions
+      name: Trial 2 - Position 2
+      content: 
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_2_position_2_random_1
+            name: MUSHRA - Trial 2, Position 2 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_2_position_2_random_2
+            name: MUSHRA - Trial 2, Position 2 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_2_position_2_random_3
+            name: MUSHRA - Trial 2, Position 2 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_2_position_2_random_4
+            name: MUSHRA - Trial 2, Position 2 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_2_position_2_random_5
+            name: MUSHRA - Trial 2, Position 2 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS05_az0_el0_lp4000Hz.wav
+            
+    - type: generic
+      id: plausibility_trial_2_position_3_instructions
+      name: Trial 2 - Position 3
+      content:
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_2_position_3_random_1
+            name: MUSHRA - Trial 2, Position 3 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_2_position_3_random_2
+            name: MUSHRA - Trial 2, Position 3 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS02_az0_el0.wav
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS02_az0_el0_lp4000Hz.wav
+            createAnchor35: false
+            createAnchor70: false
+            
+          - type: mushra
+            id: plausibility_trial_2_position_3_random_3
+            name: MUSHRA - Trial 2, Position 3 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_2_position_3_random_4
+            name: MUSHRA - Trial 2, Position 3 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_2_position_3_random_5
+            name: MUSHRA - Trial 2, Position 3 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_3_position_1_instructions
+      name: Trial 3 - Position 1
+      content: 
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_3_position_1_random_1
+            name: MUSHRA - Trial 3, Position 1 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_3_position_1_random_2
+            name: MUSHRA - Trial 3, Position 1 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_3_position_1_random_3
+            name: MUSHRA - Trial 3, Position 1 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_3_position_1_random_4
+            name: MUSHRA - Trial 3, Position 1 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_3_position_1_random_5
+            name: MUSHRA - Trial 3, Position 1 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-1.0X_1.0Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-1.0X_1.0Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-1.0X_1.0Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-1.0X_1.0Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_3_position_2_instructions
+      name: Trial 3 - Position 2
+      content: 
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_3_position_2_random_1
+            name: MUSHRA - Trial 3, Position 2 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_3_position_2_random_2
+            name: MUSHRA - Trial 3, Position 2 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_3_position_2_random_3
+            name: MUSHRA - Trial 3, Position 2 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_3_position_2_random_4
+            name: MUSHRA - Trial 3, Position 2 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_3_position_2_random_5
+            name: MUSHRA - Trial 3, Position 2 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_-2.0X_-2.75Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_-2.0X_-2.75Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_-2.0X_-2.75Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_-2.0X_-2.75Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: generic
+      id: plausibility_trial_3_position_3_instructions
+      name: Trial 3 - Position 3
+      content:
+    
+    - 
+          - random
+          - type: mushra
+            id: plausibility_trial_3_position_3_random_1
+            name: MUSHRA - Trial 3, Position 3 - Random 1
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS01_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS01_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS01_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS01_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_3_position_3_random_2
+            name: MUSHRA - Trial 3, Position 3 - Random 2
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS02_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS02_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS02_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS02_az0_el0_lp4000Hz.wav 
+          - type: mushra
+            id: plausibility_trial_3_position_3_random_3
+            name: MUSHRA - Trial 3, Position 3 - Random 3
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS03_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS03_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS03_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS03_az0_el0_lp4000Hz.wav          
+          - type: mushra
+            id: plausibility_trial_3_position_3_random_4
+            name: MUSHRA - Trial 3, Position 3 - Random 4
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS04_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS04_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS04_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS04_az0_el0_lp4000Hz.wav
+          - type: mushra
+            id: plausibility_trial_3_position_3_random_5
+            name: MUSHRA - Trial 3, Position 3 - Random 5
+            content: Please play the reference and each test stimulus, then rate how plausible each test stimulus sounds compared with the reference.
+            enableLooping: true 
+            reference: configs/resources/audio/measurements_original/HL_3.0X_1.75Y_LS05_az0_el0.wav
+            createAnchor35: false
+            createAnchor70: false
+            stimuli:
+                SIM_LP: configs/resources/audio/simulation_lowpass/SIM_HL_3.0X_1.75Y_LS05_az0_el0_lp4000Hz.wav
+                SIM_ORIG: configs/resources/audio/simulation_original/SIM_HL_3.0X_1.75Y_LS05_az0_el0.wav
+                MEAS_LP: configs/resources/audio/measurements_lowpass/HL_3.0X_1.75Y_LS05_az0_el0_lp4000Hz.wav
+
+    - type: finish
+      name: Thank you
+      content: Thank you for attending
+      showResults: false
+      writeResults: true
+      questionnaire:
+          - type: text
+            label: name/shortname/nickname
+            name: email
+            default: Participant
+          - type: number
+            label: Age
+            name: age
+            min: 0
+            max: 100
+            default: 30
+          - type: likert
+            name: gender
+            label: Gender
+            response:
+             - value: female
+               label: Female
+             - value: male
+               label: Male
+             - value: other
+               label: Other
+          - type: likert
+            name: hearing_problem
+            label: Do you have any hearing problems?
+            response:
+             - value: no
+               label: No
+             - value: yes
+               label: Yes
+          - type: likert
+            name: ear_congestion_or_cold
+            label: Do you currently have ear congestion or a cold?
+            response:
+             - value: no
+               label: No
+             - value: yes
+               label: Yes
+          - type: likert
+            name: expert_spatial
+            label: Are you an expert listener in spatial audio?
+            response:
+             - value: no
+               label: No
+             - value: yes
+               label: Yes
+          - type: likert
+            name: listening_test_experience
+            label: Have you taken part in a listening test about spatial attributes yet?
+            response:
+             - value: no
+               label: No
+             - value: yes
+               label: Yes
+          - type: likert
+            name: professional
+            label: Do you have a background in professional audio (e.g. sound/recording engineer, researcher)?
+            response:
+             - value: no
+               label: No
+             - value: yes
+               label: Yes
+          - type: long_text
+            name: comments
+            label: Additional comments (optional)
+            optional: true
+      
